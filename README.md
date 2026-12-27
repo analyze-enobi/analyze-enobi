@@ -6,29 +6,24 @@
 
 ## `//` About Me
 
-I'm **Mayank Rajput**, a **B.Tech Computer Science** student at **GLA University, Mathura**, specializing in **Artificial Intelligence and Data Science**. I enjoy solving structured problems, writing clean software, and exploring how AI, machine learning, and data analysis can turn ideas into practical applications.
-
-<br />
+I'm **Mayank Rajput**, a **B.Tech Computer Science** student specializing in **Artificial Intelligence and Data Science** at **GLA University, Mathura**. I focus on machine learning, data analysis, problem-solving, and software development — putting concepts into practice through **ModelLens** and **LearnOS** while strengthening my fundamentals in **Java**, **DSA**, **Python**, and **databases**.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>Technical Interests</strong>
-      <ul>
-        <li>Problem Solving</li>
-        <li>Data Structures and Algorithms</li>
-        <li>Artificial Intelligence and Machine Learning</li>
-        <li>Data Science and Data Analysis</li>
-        <li>Software Development</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Currently Building</strong>
-      <ul>
-        <li><strong>ModelLens</strong> — Dataset &amp; Machine Learning Studio.</li>
-        <li><strong>LearnOS</strong> — Daily Learning Application.</li>
-      </ul>
-    </td>
+    <td width="28%" valign="middle"><strong>Education</strong></td>
+    <td width="72%" valign="middle">B.Tech Computer Science (AI &amp; Data Science) · GLA University, Mathura</td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Interests</strong></td>
+    <td valign="middle">Machine learning · Data analysis · Problem-solving · Software development</td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Ongoing Learning</strong></td>
+    <td valign="middle">Java · Data Structures &amp; Algorithms · Python · Databases</td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Active Builds</strong></td>
+    <td valign="middle"><strong>ModelLens</strong> &amp; <strong>LearnOS</strong></td>
   </tr>
 </table>
 
