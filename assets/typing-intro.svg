@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="48" viewBox="0 0 820 48" role="img" aria-label="Computer Science Student · AI &amp; Data Science · Software Developer">
+  <title>Computer Science Student · AI &amp; Data Science · Software Developer</title>
+  <defs>
+    <style>
+      .role-text {
+        font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+        font-size: 15px;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+      }
+      @keyframes roleCycle1 {
+        0%, 26%   { opacity: 1; transform: translateY(0); }
+        32%, 94%  { opacity: 0; transform: translateY(-6px); }
+        99%, 100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes roleCycle2 {
+        0%, 29%   { opacity: 0; transform: translateY(6px); }
+        34%, 59%  { opacity: 1; transform: translateY(0); }
+        65%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes roleCycle3 {
+        0%, 62%   { opacity: 0; transform: translateY(6px); }
+        67%, 92%  { opacity: 1; transform: translateY(0); }
+        98%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes barBreath {
+        0%, 100% { opacity: 0.45; }
+        50%      { opacity: 0.9; }
+      }
+      .r1 { animation: roleCycle1 12s ease-in-out infinite; }
+      .r2 { opacity: 0; animation: roleCycle2 12s ease-in-out infinite; }
+      .r3 { opacity: 0; animation: roleCycle3 12s ease-in-out infinite; }
+      .underline-glow { animation: barBreath 6s ease-in-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .r1 { animation: none !important; opacity: 1 !important; transform: none !important; }
+        .r2, .r3 { animation: none !important; opacity: 0 !important; }
+        .underline-glow { animation: none !important; opacity: 0.65 !important; }
+      }
+    </style>
+
+    <linearGradient id="track-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5A0" stop-opacity="0" />
+      <stop offset="30%" stop-color="#00E5A0" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.85" />
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Minimal rotating roles (Phrase 1 visible statically as fallback) -->
+  <g class="r1">
+    <text x="410" y="25" text-anchor="middle" class="role-text" fill="#E2E8F0">
+      <tspan fill="#00E5A0">●</tspan>
+      <tspan dx="10">COMPUTER SCIENCE STUDENT</tspan>
+    </text>
+  </g>
+  <g class="r2">
+    <text x="410" y="25" text-anchor="middle" class="role-text" fill="#E2E8F0">
+      <tspan fill="#22D3EE">●</tspan>
+      <tspan dx="10">AI &amp; DATA SCIENCE</tspan>
+    </text>
+  </g>
+  <g class="r3">
+    <text x="410" y="25" text-anchor="middle" class="role-text" fill="#E2E8F0">
+      <tspan fill="#818CF8">●</tspan>
+      <tspan dx="10">SOFTWARE DEVELOPER</tspan>
+    </text>
+  </g>
+
+  <!-- Whisper-thin animated gradient underline -->
+  <line x1="250" y1="39" x2="570" y2="39" stroke="url(#track-line)" stroke-width="1.5" class="underline-glow" />
+</svg>

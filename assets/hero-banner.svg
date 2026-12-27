@@ -1,273 +1,313 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="banner-title banner-desc">
-  <title id="banner-title">Mayank Rajput — Developer Profile Banner</title>
-  <desc id="banner-desc">Mayank Rajput. Computer Science Student | AI &amp; Data Science. Building ideas into intelligent applications.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Mayank Rajput — Developer Portfolio</title>
+  <desc id="hero-desc">Mayank Rajput. Computer Science, AI &amp; Data Science. Building ideas into intelligent applications.</desc>
 
   <defs>
-    <!-- Canvas rounding clip -->
+    <style>
+      .eyebrow {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Liberation Mono', monospace;
+        font-size: 11.5px;
+        font-weight: 500;
+        letter-spacing: 0.2em;
+      }
+      .name-display {
+        font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+        font-size: 66px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+      }
+      .subtitle {
+        font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        letter-spacing: 0.05em;
+      }
+      .tagline {
+        font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+        font-size: 15px;
+        font-weight: 400;
+        letter-spacing: 0.015em;
+      }
+      .mono-meta {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace;
+        font-size: 11px;
+        letter-spacing: 0.12em;
+      }
+
+      /* Cinematic diagonal sheen sweep */
+      @keyframes sheenSweep {
+        0%   { transform: translateX(-520px); opacity: 0; }
+        12%  { opacity: 1; }
+        42%  { opacity: 1; }
+        55%  { transform: translateX(1520px); opacity: 0; }
+        100% { transform: translateX(1520px); opacity: 0; }
+      }
+
+      /* Slow orbital drift */
+      @keyframes orbitSlow {
+        from { transform: rotate(0deg); }
+        to   { transform: rotate(360deg); }
+      }
+      @keyframes orbitReverse {
+        from { transform: rotate(360deg); }
+        to   { transform: rotate(0deg); }
+      }
+
+      /* Gentle ambient status pulse */
+      @keyframes softPulse {
+        0%, 100% { opacity: 0.85; transform: scale(1); }
+        50%      { opacity: 0.35; transform: scale(1.25); }
+      }
+
+      /* Subtle entrance reveal for text (static fallback ends at opacity 1) */
+      @keyframes fadeLift {
+        0%   { opacity: 0.01; transform: translateY(10px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+
+      /* Flowing signal path */
+      @keyframes signalDash {
+        from { stroke-dashoffset: 320; }
+        to   { stroke-dashoffset: 0; }
+      }
+
+      .sheen {
+        animation: sheenSweep 14s ease-in-out infinite;
+      }
+      .orbit-cw {
+        transform-origin: 966px 176px;
+        animation: orbitSlow 54s linear infinite;
+      }
+      .orbit-ccw {
+        transform-origin: 966px 176px;
+        animation: orbitReverse 38s linear infinite;
+      }
+      .pulse-dot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: softPulse 3.6s ease-in-out infinite;
+      }
+      .reveal-1 { animation: fadeLift 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
+      .reveal-2 { animation: fadeLift 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both; }
+      .reveal-3 { animation: fadeLift 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.28s both; }
+      .reveal-4 { animation: fadeLift 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.40s both; }
+      .signal-flow {
+        stroke-dasharray: 90 230;
+        animation: signalDash 6.5s linear infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .sheen, .orbit-cw, .orbit-ccw, .pulse-dot,
+        .reveal-1, .reveal-2, .reveal-3, .reveal-4, .signal-flow {
+          animation: none !important;
+        }
+        .reveal-1, .reveal-2, .reveal-3, .reveal-4 {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+        .sheen {
+          opacity: 0 !important;
+        }
+      }
+    </style>
+
     <clipPath id="canvas-clip">
-      <rect x="0" y="0" width="1200" height="360" rx="16" ry="16" />
+      <rect x="0" y="0" width="1200" height="380" rx="18" ry="18" />
     </clipPath>
 
-    <!-- Primary dark surface gradient -->
-    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080B12" />
-      <stop offset="50%" stop-color="#0B111C" />
-      <stop offset="100%" stop-color="#080B12" />
+    <!-- Matte obsidian base gradient -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06090F" />
+      <stop offset="52%" stop-color="#0A101C" />
+      <stop offset="100%" stop-color="#060910" />
     </linearGradient>
 
-    <!-- Atmospheric emerald glow (left / upper-left) -->
-    <radialGradient id="glow-emerald" cx="14%" cy="32%" r="48%">
-      <stop offset="0%" stop-color="#00E5A0" stop-opacity="0.16" />
-      <stop offset="45%" stop-color="#00E5A0" stop-opacity="0.05" />
+    <!-- Ambient breathing glows -->
+    <radialGradient id="ambient-emerald" cx="18%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#00E5A0" stop-opacity="0.16">
+        <animate attributeName="stop-opacity" values="0.13;0.21;0.13" dur="11s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="48%" stop-color="#00E5A0" stop-opacity="0.045" />
       <stop offset="100%" stop-color="#00E5A0" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Atmospheric indigo glow (right / lower-right) -->
-    <radialGradient id="glow-indigo" cx="86%" cy="70%" r="52%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18" />
-      <stop offset="45%" stop-color="#818CF8" stop-opacity="0.06" />
+    <radialGradient id="ambient-cyan" cx="62%" cy="84%" r="44%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.10">
+        <animate attributeName="stop-opacity" values="0.07;0.14;0.07" dur="13s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ambient-indigo" cx="84%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.20">
+        <animate attributeName="stop-opacity" values="0.16;0.26;0.16" dur="12s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="48%" stop-color="#818CF8" stop-opacity="0.055" />
       <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Subtle top-center ambient mist -->
-    <radialGradient id="glow-top" cx="52%" cy="0%" r="40%">
-      <stop offset="0%" stop-color="#F1F5F9" stop-opacity="0.045" />
-      <stop offset="100%" stop-color="#F1F5F9" stop-opacity="0" />
-    </radialGradient>
-
-    <!-- Top edge hairline accent -->
-    <linearGradient id="top-accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00E5A0" stop-opacity="0" />
-      <stop offset="22%" stop-color="#00E5A0" stop-opacity="0.65" />
-      <stop offset="50%" stop-color="#F1F5F9" stop-opacity="0.30" />
-      <stop offset="78%" stop-color="#818CF8" stop-opacity="0.65" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    <!-- Diagonal cinematic light sweep -->
+    <linearGradient id="sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.04" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.065" />
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.035" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Main heading subtle metallic white gradient -->
-    <linearGradient id="heading-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="55%" stop-color="#F1F5F9" />
-      <stop offset="100%" stop-color="#CBD5E1" />
-    </linearGradient>
-
-    <!-- Emerald to indigo accent bar -->
-    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Accent hairline gradient -->
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00E5A0" />
+      <stop offset="50%" stop-color="#22D3EE" />
       <stop offset="100%" stop-color="#818CF8" />
     </linearGradient>
 
-    <!-- Signal wave stroke gradient -->
-    <linearGradient id="wave-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00E5A0" stop-opacity="0.15" />
-      <stop offset="35%" stop-color="#00E5A0" stop-opacity="0.85" />
-      <stop offset="75%" stop-color="#818CF8" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.20" />
+    <!-- Top edge specular highlight -->
+    <linearGradient id="edge-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5A0" stop-opacity="0" />
+      <stop offset="28%" stop-color="#00E5A0" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.55" />
+      <stop offset="72%" stop-color="#818CF8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Terminal card surface gradient -->
-    <linearGradient id="panel-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#131C2B" stop-opacity="0.88" />
-      <stop offset="100%" stop-color="#0E1520" stop-opacity="0.84" />
+    <!-- Display surname gradient -->
+    <linearGradient id="name-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5A0" />
+      <stop offset="52%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#818CF8" />
     </linearGradient>
 
-    <!-- Subtle background architectural grid -->
-    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1" />
+    <!-- Refined white display gradient -->
+    <linearGradient id="name-white" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+
+    <!-- Fine dot matrix pattern -->
+    <pattern id="dot-matrix" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1" fill="#F1F5F9" fill-opacity="0.065" />
     </pattern>
 
-    <!-- Soft radial mask for the background grid -->
-    <radialGradient id="grid-mask-grad" cx="50%" cy="50%" r="68%">
+    <!-- Soft radial mask for dot matrix -->
+    <radialGradient id="matrix-mask-grad" cx="55%" cy="50%" r="62%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
-      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.45" />
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </radialGradient>
-    <mask id="grid-mask">
-      <rect x="0" y="0" width="1200" height="360" fill="url(#grid-mask-grad)" />
+    <mask id="matrix-mask">
+      <rect x="0" y="0" width="1200" height="380" fill="url(#matrix-mask-grad)" />
     </mask>
   </defs>
 
   <g clip-path="url(#canvas-clip)">
-    <!-- Background layers -->
-    <rect x="0" y="0" width="1200" height="360" fill="url(#bg-gradient)" />
-    <rect x="0" y="0" width="1200" height="360" fill="url(#glow-emerald)" />
-    <rect x="0" y="0" width="1200" height="360" fill="url(#glow-indigo)" />
-    <rect x="0" y="0" width="1200" height="360" fill="url(#glow-top)" />
+    <!-- Base surface & atmospheric lighting -->
+    <rect x="0" y="0" width="1200" height="380" fill="url(#bg-base)" />
+    <rect x="0" y="0" width="1200" height="380" fill="url(#ambient-emerald)" />
+    <rect x="0" y="0" width="1200" height="380" fill="url(#ambient-cyan)" />
+    <rect x="0" y="0" width="1200" height="380" fill="url(#ambient-indigo)" />
 
-    <!-- Masked subtle grid -->
-    <rect x="0" y="0" width="1200" height="360" fill="url(#grid-pattern)" mask="url(#grid-mask)" />
+    <!-- Fine masked dot matrix -->
+    <rect x="0" y="0" width="1200" height="380" fill="url(#dot-matrix)" mask="url(#matrix-mask)" />
 
-    <!-- Subtle coordinate crosshairs at select grid intersections -->
-    <g stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1">
-      <path d="M 196 120 L 204 120 M 200 116 L 200 124" />
-      <path d="M 556 80 L 564 80 M 560 76 L 560 84" />
-      <path d="M 676 280 L 684 280 M 680 276 L 680 284" />
+    <!-- Subtle top edge specular highlight -->
+    <line x1="0" y1="1" x2="1200" y2="1" stroke="url(#edge-glow)" stroke-width="1.5" />
+
+    <!-- Cinematic diagonal sheen -->
+    <g class="sheen">
+      <polygon points="0,0 240,0 80,380 -160,380" fill="url(#sweep-grad)" />
     </g>
 
-    <!-- Minimal ambient orbital arcs on the right side -->
-    <g fill="none" stroke-linecap="round">
-      <circle cx="1010" cy="186" r="190" stroke="#818CF8" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="4 8" />
-      <circle cx="1010" cy="186" r="142" stroke="#00E5A0" stroke-opacity="0.06" stroke-width="1" />
-    </g>
-
-    <!-- Top terminal chrome bar -->
-    <rect x="0" y="0" width="1200" height="44" fill="#101722" fill-opacity="0.72" />
-    <line x1="0" y1="44" x2="1200" y2="44" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1" />
-
-    <!-- Window control indicators (refined, low-noise) -->
+    <!-- ===================================================== -->
+    <!-- RIGHT SIDE: LAYERED ORBITAL TELEMETRY GEOMETRY        -->
+    <!-- ===================================================== -->
     <g>
-      <circle cx="32" cy="22" r="4.5" fill="#00E5A0" fill-opacity="0.78" />
-      <circle cx="50" cy="22" r="4.5" fill="#818CF8" fill-opacity="0.58" />
-      <circle cx="68" cy="22" r="4.5" fill="#94A3B8" fill-opacity="0.32" />
+      <!-- Outer static coordinate ring (center 966,176; right tick aligns at 1118 ≈ 80px margin) -->
+      <circle cx="966" cy="176" r="142" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" />
+
+      <!-- Slowly rotating dashed emerald/cyan orbit -->
+      <g class="orbit-cw">
+        <circle cx="966" cy="176" r="116" fill="none" stroke="#00E5A0" stroke-opacity="0.20" stroke-width="1" stroke-dasharray="3 9" />
+        <circle cx="966" cy="60" r="4" fill="#00E5A0" />
+        <circle cx="966" cy="60" r="9" fill="#00E5A0" fill-opacity="0.16" />
+        <circle cx="1082" cy="176" r="2.6" fill="#22D3EE" fill-opacity="0.9" />
+      </g>
+
+      <!-- Counter-rotating indigo inner orbit -->
+      <g class="orbit-ccw">
+        <circle cx="966" cy="176" r="84" fill="none" stroke="#818CF8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="28 18 6 18" />
+        <circle cx="882" cy="176" r="3.6" fill="#818CF8" />
+        <circle cx="882" cy="176" r="8" fill="#818CF8" fill-opacity="0.18" />
+      </g>
+
+      <!-- Static subtle center disc -->
+      <circle cx="966" cy="176" r="52" fill="#0D1422" fill-opacity="0.86" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1" />
+
+      <!-- Animated signal wave inside center core -->
+      <path d="M 924 178 C 936 178, 940 158, 952 166 C 964 174, 970 190, 982 176 C 992 164, 998 170, 1008 170"
+            fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round" />
+      <path d="M 924 178 C 936 178, 940 158, 952 166 C 964 174, 970 190, 982 176 C 992 164, 998 170, 1008 170"
+            fill="none" stroke="url(#accent-line)" stroke-width="2" stroke-linecap="round" class="signal-flow" />
+
+      <!-- Minimal cardinal tick marks -->
+      <g stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1">
+        <line x1="966" y1="26" x2="966" y2="34" />
+        <line x1="966" y1="318" x2="966" y2="326" />
+        <line x1="816" y1="176" x2="824" y2="176" />
+        <line x1="1108" y1="176" x2="1116" y2="176" />
+      </g>
+
+      <!-- Right-aligned status badge clear of orbital rings, matching 80px left margin -->
+      <text x="1120" y="352" text-anchor="end" class="mono-meta" fill="#94A3B8">
+        <tspan fill="#00E5A0">●</tspan>
+        <tspan dx="6">ANALYZE-ENOBI</tspan>
+        <tspan dx="8" fill="#475569">/</tspan>
+        <tspan dx="8" fill="#CBD5E1">CS · AI &amp; DS</tspan>
+      </text>
     </g>
 
-    <!-- Terminal path indicator -->
-    <text x="92" y="26" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="0.02em">
-      <tspan fill="#00E5A0">~</tspan><tspan fill="#64748B">/</tspan><tspan fill="#CBD5E1">analyze-enobi</tspan><tspan fill="#64748B">/profile</tspan>
+    <!-- ===================================================== -->
+    <!-- LEFT SIDE: EDITORIAL DISPLAY TYPOGRAPHY               -->
+    <!-- ===================================================== -->
+    <g transform="translate(80, 0)">
+      <!-- Eyebrow status line -->
+      <g class="reveal-1">
+        <circle cx="5" cy="70" r="3.5" fill="#00E5A0" class="pulse-dot" />
+        <circle cx="5" cy="70" r="2.2" fill="#00E5A0" />
+        <text x="18" y="74" class="eyebrow" fill="#34F5B8">PORTFOLIO</text>
+      </g>
+
+      <!-- Two-line stacked editorial display name -->
+      <g class="reveal-2">
+        <text x="-3" y="154" class="name-display" fill="url(#name-white)">MAYANK</text>
+        <text x="-3" y="220" class="name-display" fill="url(#name-accent)">RAJPUT</text>
+      </g>
+
+      <!-- Sleek accent divider -->
+      <g class="reveal-3">
+        <rect x="0" y="246" width="96" height="2.5" rx="1.25" fill="url(#accent-line)" />
+        <circle cx="108" cy="247.25" r="2" fill="#818CF8" fill-opacity="0.7" />
+      </g>
+
+      <!-- Subtitle & tagline -->
+      <g class="reveal-4">
+        <text x="0" y="284" class="subtitle" fill="#E2E8F0">
+          Computer Science <tspan dx="8" fill="#22D3EE">·</tspan><tspan dx="8">AI &amp; Data Science</tspan>
+        </text>
+        <text x="0" y="314" class="tagline" fill="#94A3B8">
+          Building. Learning. Solving. Improving.
+        </text>
+      </g>
+    </g>
+
+    <!-- Bottom secondary handle -->
+    <text x="80" y="352" class="mono-meta" fill="#64748B">
+      <tspan fill="#22D3EE">//</tspan>
+      <tspan dx="6" fill="#94A3B8">github.com/analyze-enobi</tspan>
     </text>
-
-    <!-- Decorative system status pill -->
-    <g transform="translate(1038, 11)">
-      <rect x="0" y="0" width="132" height="22" rx="11" fill="#00E5A0" fill-opacity="0.08" stroke="#00E5A0" stroke-opacity="0.28" stroke-width="1" />
-      <circle cx="15" cy="11" r="6" fill="#00E5A0" fill-opacity="0.16" />
-      <circle cx="15" cy="11" r="2.8" fill="#00E5A0" />
-      <text x="28" y="15" fill="#00E5A0" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.11em">STATUS: LIVE</text>
-    </g>
-
-    <!-- Top edge highlight -->
-    <line x1="0" y1="1" x2="1200" y2="1" stroke="url(#top-accent)" stroke-width="1.5" />
-
-    <!-- ===================================================== -->
-    <!-- MAIN IDENTITY BLOCK (LEFT)                            -->
-    <!-- ===================================================== -->
-    <g transform="translate(72, 0)">
-      <!-- Terminal prompt line -->
-      <g transform="translate(0, 108)">
-        <rect x="0" y="-14" width="236" height="24" rx="5" fill="#101722" fill-opacity="0.9" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" />
-        <text x="12" y="2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
-          <tspan fill="#00E5A0" font-weight="700">&gt;</tspan>
-          <tspan dx="6" fill="#F1F5F9">whoami</tspan>
-          <tspan dx="8" fill="#818CF8">--profile</tspan>
-        </text>
-        <!-- Static cursor block -->
-        <rect x="190" y="-8" width="7" height="12" rx="1" fill="#00E5A0" fill-opacity="0.88" />
-      </g>
-
-      <!-- Dominant Name Heading -->
-      <text x="-2" y="176" fill="url(#heading-gradient)" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="3.5">
-        MAYANK RAJPUT
-      </text>
-
-      <!-- Crisp emerald-to-indigo divider accent -->
-      <rect x="0" y="198" width="84" height="3.5" rx="1.75" fill="url(#accent-bar)" />
-      <rect x="92" y="198" width="12" height="3.5" rx="1.75" fill="#818CF8" fill-opacity="0.45" />
-
-      <!-- Professional Subtitle -->
-      <text x="0" y="236" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.4">
-        <tspan fill="#E2E8F0">COMPUTER SCIENCE STUDENT</tspan>
-        <tspan dx="12" fill="#00E5A0">|</tspan>
-        <tspan dx="12" fill="#E2E8F0">AI &amp; DATA SCIENCE</tspan>
-      </text>
-
-      <!-- Tagline -->
-      <text x="0" y="272" fill="#94A3B8" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="400" letter-spacing="0.2">
-        Building ideas into intelligent applications.
-      </text>
-    </g>
-
-    <!-- ===================================================== -->
-    <!-- RIGHT TERMINAL / DATA MODULE                          -->
-    <!-- ===================================================== -->
-    <g transform="translate(808, 76)">
-      <!-- Subtle backing offset accent border -->
-      <rect x="8" y="8" width="320" height="206" rx="12" fill="none" stroke="#818CF8" stroke-opacity="0.14" stroke-width="1" />
-
-      <!-- Main card surface -->
-      <rect x="0" y="0" width="320" height="206" rx="12" fill="url(#panel-bg)" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1" />
-
-      <!-- Card header -->
-      <path d="M 0 12 A 12 12 0 0 1 12 0 L 308 0 A 12 12 0 0 1 320 12 L 320 34 L 0 34 Z" fill="#FFFFFF" fill-opacity="0.03" />
-      <line x1="0" y1="34" x2="320" y2="34" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1" />
-
-      <text x="16" y="21" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="0.06em">identity.json</text>
-      <text x="304" y="21" text-anchor="end" fill="#00E5A0" fill-opacity="0.9" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.5" letter-spacing="0.08em">v1.0</text>
-
-      <!-- Minimalist AI / Data Science node constellation -->
-      <g transform="translate(16, 48)">
-        <!-- Subtle graph baseline grid inside module -->
-        <line x1="0" y1="54" x2="288" y2="54" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1" stroke-dasharray="3 4" />
-        <line x1="0" y1="27" x2="288" y2="27" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" stroke-dasharray="3 4" />
-
-        <!-- Smooth signal / vector curve -->
-        <path d="M 0 46 C 32 44, 48 16, 82 22 C 116 28, 128 48, 162 34 C 196 20, 214 8, 248 16 C 266 20, 276 14, 288 10"
-              fill="none" stroke="url(#wave-gradient)" stroke-width="1.75" stroke-linecap="round" />
-
-        <!-- Subtle connecting edges between nodes -->
-        <g stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1">
-          <line x1="82" y1="22" x2="162" y2="34" />
-          <line x1="162" y1="34" x2="248" y2="16" />
-          <line x1="82" y1="22" x2="206" y2="8" />
-        </g>
-
-        <!-- Data nodes -->
-        <circle cx="82" cy="22" r="6" fill="#00E5A0" fill-opacity="0.16" />
-        <circle cx="82" cy="22" r="2.8" fill="#00E5A0" />
-
-        <circle cx="162" cy="34" r="5" fill="#F1F5F9" fill-opacity="0.14" />
-        <circle cx="162" cy="34" r="2.3" fill="#F1F5F9" />
-
-        <circle cx="248" cy="16" r="6" fill="#818CF8" fill-opacity="0.20" />
-        <circle cx="248" cy="16" r="2.8" fill="#818CF8" />
-
-        <circle cx="206" cy="8" r="2" fill="#00E5A0" fill-opacity="0.65" />
-        <circle cx="288" cy="10" r="2.4" fill="#818CF8" />
-      </g>
-
-      <!-- Divider between visual graph and metadata -->
-      <line x1="16" y1="108" x2="304" y2="108" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1" />
-
-      <!-- Structured profile metadata (no invented claims) -->
-      <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5">
-        <text x="18" y="131">
-          <tspan fill="#64748B">handle</tspan>
-          <tspan x="92" fill="#00E5A0">"analyze-enobi"</tspan>
-        </text>
-        <text x="18" y="153">
-          <tspan fill="#64748B">field</tspan>
-          <tspan x="92" fill="#F1F5F9">"Computer Science"</tspan>
-        </text>
-        <text x="18" y="175">
-          <tspan fill="#64748B">focus</tspan>
-          <tspan x="92" fill="#818CF8">"AI &amp; Data Science"</tspan>
-        </text>
-      </g>
-
-      <!-- Bottom subtle progress bar -->
-      <rect x="18" y="191" width="284" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.07" />
-      <rect x="18" y="191" width="186" height="3" rx="1.5" fill="url(#accent-bar)" fill-opacity="0.9" />
-    </g>
-
-    <!-- ===================================================== -->
-    <!-- BOTTOM FOOTER STRIP                                   -->
-    <!-- ===================================================== -->
-    <line x1="72" y1="312" x2="1128" y2="312" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1" />
-
-    <text x="72" y="338" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" letter-spacing="0.04em">
-      <tspan fill="#00E5A0">//</tspan>
-      <tspan dx="8" fill="#94A3B8">github.com/analyze-enobi</tspan>
-    </text>
-
-    <g font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="0.14em">
-      <text x="1128" y="338" text-anchor="end">
-        <tspan fill="#64748B">SYS</tspan>
-        <tspan dx="6" fill="#00E5A0">•</tspan>
-        <tspan dx="6" fill="#94A3B8">CS</tspan>
-        <tspan dx="6" fill="#818CF8">•</tspan>
-        <tspan dx="6" fill="#94A3B8">AI &amp; DS</tspan>
-      </text>
-    </g>
   </g>
 
-  <!-- Crisp outer border stroke -->
-  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="15.5" ry="15.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" />
+  <!-- Crisp inset 1px outer border -->
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="17.5" ry="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1" />
 </svg>

@@ -2,6 +2,10 @@
   <img src="assets/hero-banner.svg" width="100%" alt="Mayank Rajput - Developer Profile Banner" />
 </p>
 
+<p align="center">
+  <img src="assets/typing-intro.svg" width="820" alt="Computer Science Student | AI &amp; Data Science | Software Developer" />
+</p>
+
 <br />
 
 ## `//` About Me
