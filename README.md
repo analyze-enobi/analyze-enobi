@@ -38,36 +38,38 @@ I'm **Mayank Rajput**, a **B.Tech Computer Science** student at **GLA University
 
 <table>
   <tr>
-    <td width="30%" valign="middle"><strong>Programming Languages</strong></td>
-    <td width="70%" valign="middle">
-      <img src="https://skillicons.dev/icons?i=java,py&amp;theme=dark" height="36" alt="Java and Python" /><br />
-      <code>Java</code> &nbsp;<code>Python</code>
+    <td width="32%" valign="middle"><strong>Programming Languages</strong></td>
+    <td width="68%" valign="middle">
+      <img src="https://skillicons.dev/icons?i=java,py,ts&amp;theme=dark" height="36" alt="Java, Python, and TypeScript" /><br />
+      <code>Java</code> &nbsp;<code>Python</code> &nbsp;<code>TypeScript</code>
     </td>
   </tr>
   <tr>
-    <td valign="middle"><strong>Data Science</strong></td>
+    <td valign="middle"><strong>Data Science &amp; Machine Learning</strong></td>
     <td valign="middle">
-      <code>Pandas</code> &nbsp;<code>NumPy</code>
+      <img src="https://skillicons.dev/icons?i=sklearn&amp;theme=dark" height="36" alt="Scikit-learn" /><br />
+      <code>Pandas</code> &nbsp;<code>NumPy</code> &nbsp;<code>Scikit-learn</code> &nbsp;<code>Plotly</code>
     </td>
   </tr>
   <tr>
-    <td valign="middle"><strong>Database</strong></td>
+    <td valign="middle"><strong>Full-Stack Development</strong></td>
     <td valign="middle">
-      <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" height="36" alt="MySQL" /><br />
-      <code>MySQL</code> &nbsp;<code>SQL</code>
+      <img src="https://skillicons.dev/icons?i=nextjs,react&amp;theme=dark" height="36" alt="Next.js and React" /><br />
+      <code>Next.js</code> &nbsp;<code>React</code> &nbsp;<code>Streamlit</code>
     </td>
   </tr>
   <tr>
-    <td valign="middle"><strong>Development Tools</strong></td>
+    <td valign="middle"><strong>Databases</strong></td>
+    <td valign="middle">
+      <img src="https://skillicons.dev/icons?i=mysql,sqlite&amp;theme=dark" height="36" alt="MySQL and SQLite" /><br />
+      <code>MySQL</code> &nbsp;<code>SQLite</code> &nbsp;<code>SQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Tools &amp; Platforms</strong></td>
     <td valign="middle">
       <img src="https://skillicons.dev/icons?i=git,github&amp;theme=dark" height="36" alt="Git and GitHub" /><br />
-      <code>Git</code> &nbsp;<code>GitHub</code> &nbsp;<code>Streamlit</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>Computer Science</strong></td>
-    <td valign="middle">
-      <code>Data Structures and Algorithms</code> &nbsp;<code>DBMS</code>
+      <code>Git</code> &nbsp;<code>GitHub</code>
     </td>
   </tr>
 </table>
