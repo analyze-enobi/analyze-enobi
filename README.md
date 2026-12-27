@@ -76,49 +76,69 @@ I'm **Mayank Rajput**, a **B.Tech Computer Science** student at **GLA University
 
 ## `//` Featured Projects
 
+<sub>Two active builds exploring leakage-safe machine learning and local-first full-stack development. Neither project is publicly deployed yet.</sub>
+
+<br />
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <code>PROJECT 01</code>&nbsp;&nbsp;<img src="https://img.shields.io/badge/status-active_development-00E5A0?style=flat-square&amp;labelColor=101722" alt="Status: Active Development" />
+      <p>
+        <code>PROJECT 01</code> &nbsp;<img src="https://img.shields.io/badge/ML_%26_Data-active_development-00E5A0?style=flat-square&amp;labelColor=101722" alt="ModelLens Status: Active Development" />
+      </p>
       <h3>ModelLens</h3>
-      <sub>Dataset &amp; Machine Learning Studio</sub>
+      <sub><strong>Dataset &amp; Machine Learning Studio</strong></sub>
       <p>
-        An interactive no-code dataset exploration and machine learning studio built with Python and Streamlit, emphasizing leakage-safe pipelines and experiment integrity.
+        An interactive no-code platform for exploring CSV datasets, auditing data quality, and training Scikit-learn models without data leakage.
       </p>
+      <strong>Key Highlights</strong>
       <ul>
-        <li>CSV ingestion, schema inspection, and dataset management.</li>
-        <li>Data quality scoring and IQR-based outlier detection.</li>
-        <li>Interactive Plotly visualizations for exploratory analysis.</li>
-        <li>Leakage-safe preprocessing, train-test splitting, and Scikit-learn pipelines.</li>
-        <li>Dataset signature &amp; split-fingerprint tracking with CSV/JSON evaluation exports.</li>
+        <li><strong>Data Ingestion</strong> — Multi-encoding CSV loading and schema inspection.</li>
+        <li><strong>Quality Audit</strong> — 0–100 health scoring and IQR-based outlier detection.</li>
+        <li><strong>Visual Studio</strong> — Interactive Plotly charts for exploratory analysis.</li>
+        <li><strong>Leakage-Safe ML</strong> — Training-only preprocessing pipelines and split validation.</li>
+        <li><strong>Experiment Tracking</strong> — Dataset signatures, split fingerprints, and CSV/JSON exports.</li>
       </ul>
-      <p>
-        <code>Python</code> &nbsp;<code>Streamlit</code> &nbsp;<code>Pandas</code> &nbsp;<code>NumPy</code> &nbsp;<code>Scikit-learn</code> &nbsp;<code>Plotly</code>
-      </p>
-      <p>
-        <a href="https://github.com/analyze-enobi/ModelLens"><img src="https://img.shields.io/badge/View_Repository-ModelLens-00E5A0?style=flat-square&amp;logo=github&amp;logoColor=00E5A0&amp;labelColor=101722" alt="View ModelLens Repository" /></a>
-      </p>
     </td>
     <td width="50%" valign="top">
-      <code>PROJECT 02</code>&nbsp;&nbsp;<img src="https://img.shields.io/badge/status-active_development-818CF8?style=flat-square&amp;labelColor=101722" alt="Status: Active Development" />
+      <p>
+        <code>PROJECT 02</code> &nbsp;<img src="https://img.shields.io/badge/Full--Stack-active_development-818CF8?style=flat-square&amp;labelColor=101722" alt="LearnOS Status: Active Development" />
+      </p>
       <h3>LearnOS</h3>
-      <sub>Personal Daily Learning &amp; Productivity Workspace</sub>
+      <sub><strong>Personal Daily Learning &amp; Productivity Workspace</strong></sub>
       <p>
-        A local-first full-stack learning workspace built with Next.js and TypeScript, combining structured daily practice modules with persistent SQLite storage.
+        A calm, local-first web application combining structured daily practice modules with persistent SQLite storage and timezone-safe streak tracking.
       </p>
+      <strong>Key Highlights</strong>
       <ul>
-        <li>Daily learning dashboard with streak tracking and a 16-week activity heatmap.</li>
-        <li>Vocabulary learning and review scheduling system.</li>
-        <li>Reading comprehension and speaking practice modules.</li>
-        <li>DSA daily concept studio with persistent notes.</li>
-        <li>SQLite persistence with versioned transactional migrations and automated tests.</li>
+        <li><strong>Daily Dashboard</strong> — Progress metrics, streaks, and a 16-week activity heatmap.</li>
+        <li><strong>Vocabulary Studio</strong> — Daily lessons with review scheduling and history logs.</li>
+        <li><strong>Communication</strong> — Reading comprehension and speaking self-review checklists.</li>
+        <li><strong>DSA Concept Studio</strong> — Daily concept study with persistent notes.</li>
+        <li><strong>Local Persistence</strong> — Built-in SQLite (<code>node:sqlite</code>), versioned migrations, and tests.</li>
       </ul>
-      <p>
-        <code>TypeScript</code> &nbsp;<code>Next.js</code> &nbsp;<code>React</code> &nbsp;<code>SQLite</code> &nbsp;<code>Tailwind CSS</code>
-      </p>
-      <p>
-        <a href="https://github.com/analyze-enobi/LearnOs"><img src="https://img.shields.io/badge/View_Repository-LearnOS-818CF8?style=flat-square&amp;logo=github&amp;logoColor=818CF8&amp;labelColor=101722" alt="View LearnOS Repository" /></a>
-      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="middle">
+      <sub><strong>STACK</strong></sub><br />
+      <code>Python</code> &nbsp;<code>Streamlit</code> &nbsp;<code>Pandas</code> &nbsp;<code>NumPy</code> &nbsp;<code>Scikit-learn</code> &nbsp;<code>Plotly</code>
+    </td>
+    <td valign="middle">
+      <sub><strong>STACK</strong></sub><br />
+      <code>TypeScript</code> &nbsp;<code>Next.js</code> &nbsp;<code>React</code> &nbsp;<code>SQLite</code> &nbsp;<code>Tailwind CSS</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/analyze-enobi/ModelLens"><img src="https://img.shields.io/badge/View_Repository-ModelLens-00E5A0?style=flat-square&amp;logo=github&amp;logoColor=00E5A0&amp;labelColor=101722" alt="View ModelLens Repository" /></a>
+      <br />
+      <sub>Local Streamlit app · <a href="https://github.com/analyze-enobi/ModelLens">analyze-enobi/ModelLens</a></sub>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/analyze-enobi/LearnOs"><img src="https://img.shields.io/badge/View_Repository-LearnOS-818CF8?style=flat-square&amp;logo=github&amp;logoColor=818CF8&amp;labelColor=101722" alt="View LearnOS Repository" /></a>
+      <br />
+      <sub>Local Next.js app · <a href="https://github.com/analyze-enobi/LearnOs">analyze-enobi/LearnOs</a></sub>
     </td>
   </tr>
 </table>
