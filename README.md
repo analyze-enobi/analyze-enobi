@@ -6,7 +6,9 @@
 
 ## `//` About Me
 
-I'm **Mayank Rajput**, a **B.Tech Computer Science** student specializing in **Artificial Intelligence and Data Science** at **GLA University, Mathura**. I focus on machine learning, data analysis, problem-solving, and software development — putting concepts into practice through **ModelLens** and **LearnOS** while strengthening my fundamentals in **Java**, **DSA**, **Python**, and **databases**.
+I'm Mayank Rajput, a Computer Science undergraduate at GLA University, interested in building practical software solutions and exploring the intersection of data, machine learning, and technology.
+
+I enjoy solving algorithmic problems, developing applications, and turning ideas into working projects. Currently strengthening my skills in Java, Data Structures & Algorithms, Data Science, and Full-Stack Development through continuous learning and hands-on building.
 
 <table>
   <tr>
