@@ -278,6 +278,8 @@ Areas where I'm actively deepening my understanding and building practical exper
 
 <p align="center">
   <a href="https://github.com/analyze-enobi"><img src="https://img.shields.io/badge/GitHub-analyze--enobi-00E5A0?style=flat-square&amp;logo=github&amp;logoColor=00E5A0&amp;labelColor=101722" alt="GitHub Profile: analyze-enobi" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mayank-rajput-8a0b21390"><img src="https://img.shields.io/badge/LinkedIn-Mayank_Rajput-818CF8?style=flat-square&amp;labelColor=101722" alt="LinkedIn Profile: Mayank Rajput" /></a>
 </p>
 
 <p align="center">
