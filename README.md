@@ -75,72 +75,48 @@ I enjoy solving algorithmic problems, developing applications, and turning ideas
 
 ## `//` Featured Projects
 
-<sub>Two active builds exploring leakage-safe machine learning and local-first full-stack development. Neither project is publicly deployed yet.</sub>
+### ModelLens
 
-<br />
+![AI & Data Science — In Development](https://img.shields.io/badge/AI_%26_Data_Science-In_Development-00E5A0?style=flat-square&labelColor=101722)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p>
-        <code>PROJECT 01</code> &nbsp;<img src="https://img.shields.io/badge/ML_%26_Data-active_development-00E5A0?style=flat-square&amp;labelColor=101722" alt="ModelLens Status: Active Development" />
-      </p>
-      <h3>ModelLens</h3>
-      <sub><strong>Dataset &amp; Machine Learning Studio</strong></sub>
-      <p>
-        An interactive no-code platform for exploring CSV datasets, auditing data quality, and training Scikit-learn models without data leakage.
-      </p>
-      <strong>Key Highlights</strong>
-      <ul>
-        <li><strong>Data Ingestion</strong> — Multi-encoding CSV loading and schema inspection.</li>
-        <li><strong>Quality Audit</strong> — 0–100 health scoring and IQR-based outlier detection.</li>
-        <li><strong>Visual Studio</strong> — Interactive Plotly charts for exploratory analysis.</li>
-        <li><strong>Leakage-Safe ML</strong> — Training-only preprocessing pipelines and split validation.</li>
-        <li><strong>Experiment Tracking</strong> — Dataset signatures, split fingerprints, and CSV/JSON exports.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <p>
-        <code>PROJECT 02</code> &nbsp;<img src="https://img.shields.io/badge/Full--Stack-active_development-818CF8?style=flat-square&amp;labelColor=101722" alt="LearnOS Status: Active Development" />
-      </p>
-      <h3>LearnOS</h3>
-      <sub><strong>Personal Daily Learning &amp; Productivity Workspace</strong></sub>
-      <p>
-        A calm, local-first web application combining structured daily practice modules with persistent SQLite storage and timezone-safe streak tracking.
-      </p>
-      <strong>Key Highlights</strong>
-      <ul>
-        <li><strong>Daily Dashboard</strong> — Progress metrics, streaks, and a 16-week activity heatmap.</li>
-        <li><strong>Vocabulary Studio</strong> — Daily lessons with review scheduling and history logs.</li>
-        <li><strong>Communication</strong> — Reading comprehension and speaking self-review checklists.</li>
-        <li><strong>DSA Concept Studio</strong> — Daily concept study with persistent notes.</li>
-        <li><strong>Local Persistence</strong> — Built-in SQLite (<code>node:sqlite</code>), versioned migrations, and tests.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle">
-      <sub><strong>STACK</strong></sub><br />
-      <code>Python</code> &nbsp;<code>Streamlit</code> &nbsp;<code>Pandas</code> &nbsp;<code>NumPy</code> &nbsp;<code>Scikit-learn</code> &nbsp;<code>Plotly</code>
-    </td>
-    <td valign="middle">
-      <sub><strong>STACK</strong></sub><br />
-      <code>TypeScript</code> &nbsp;<code>Next.js</code> &nbsp;<code>React</code> &nbsp;<code>SQLite</code> &nbsp;<code>Tailwind CSS</code>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="middle">
-      <a href="https://github.com/analyze-enobi/ModelLens"><img src="https://img.shields.io/badge/View_Repository-ModelLens-00E5A0?style=flat-square&amp;logo=github&amp;logoColor=00E5A0&amp;labelColor=101722" alt="View ModelLens Repository" /></a>
-      <br />
-      <sub>Local Streamlit app · <a href="https://github.com/analyze-enobi/ModelLens">analyze-enobi/ModelLens</a></sub>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://github.com/analyze-enobi/LearnOs"><img src="https://img.shields.io/badge/View_Repository-LearnOS-818CF8?style=flat-square&amp;logo=github&amp;logoColor=818CF8&amp;labelColor=101722" alt="View LearnOS Repository" /></a>
-      <br />
-      <sub>Local Next.js app · <a href="https://github.com/analyze-enobi/LearnOs">analyze-enobi/LearnOs</a></sub>
-    </td>
-  </tr>
-</table>
+An interactive platform for dataset exploration, data quality analysis, and machine learning experimentation.
+
+- Dataset inspection and automated quality auditing.
+- Interactive data visualization using Plotly.
+- Leakage-safe ML training and evaluation.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-101722?style=flat-square&amp;logo=python&amp;logoColor=00E5A0" alt="Python" />
+  <img src="https://img.shields.io/badge/Streamlit-101722?style=flat-square&amp;logo=streamlit&amp;logoColor=00E5A0" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Pandas-101722?style=flat-square&amp;logo=pandas&amp;logoColor=00E5A0" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-101722?style=flat-square&amp;logo=numpy&amp;logoColor=00E5A0" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Scikit--learn-101722?style=flat-square&amp;logo=scikitlearn&amp;logoColor=00E5A0" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Plotly-101722?style=flat-square&amp;logo=plotly&amp;logoColor=00E5A0" alt="Plotly" />
+</p>
+
+<a href="https://github.com/analyze-enobi/ModelLens"><img src="https://img.shields.io/badge/View_Repository-00E5A0?style=flat-square&amp;logo=github&amp;logoColor=080B12" alt="View ModelLens Repository" /></a>
+
+---
+
+### LearnOS
+
+![Full-Stack Development — In Development](https://img.shields.io/badge/Full--Stack_Development-In_Development-22D3EE?style=flat-square&labelColor=101722)
+
+A personal learning and productivity workspace designed to make daily learning structured and consistent.
+
+- Daily learning dashboard and progress tracking.
+- Vocabulary and communication practice.
+- DSA learning with persistent notes.
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-101722?style=flat-square&amp;logo=typescript&amp;logoColor=22D3EE" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-101722?style=flat-square&amp;logo=nextdotjs&amp;logoColor=22D3EE" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-101722?style=flat-square&amp;logo=react&amp;logoColor=22D3EE" alt="React" />
+  <img src="https://img.shields.io/badge/SQLite-101722?style=flat-square&amp;logo=sqlite&amp;logoColor=22D3EE" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-101722?style=flat-square&amp;logo=tailwindcss&amp;logoColor=22D3EE" alt="Tailwind CSS" />
+</p>
+
+<a href="https://github.com/analyze-enobi/LearnOS"><img src="https://img.shields.io/badge/View_Repository-22D3EE?style=flat-square&amp;logo=github&amp;logoColor=080B12" alt="View LearnOS Repository" /></a>
 
 <br />
 
