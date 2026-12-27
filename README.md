@@ -199,7 +199,7 @@ I'm **Mayank Rajput**, a **B.Tech Computer Science** student specializing in **A
     <td width="46%" valign="middle">
       <strong>Public Repository Snapshot</strong>
       <br />
-      <sub>Verified via GitHub Public API (public repos only)</sub>
+      <sub>GitHub Public API (snapshot: Dec 2026)</sub>
       <br /><br />
       <table>
         <tr>
@@ -212,14 +212,14 @@ I'm **Mayank Rajput**, a **B.Tech Computer Science** student specializing in **A
         </tr>
         <tr>
           <td><strong>Languages (Public)</strong></td>
-          <td align="right"><code>C · Java · Notebook</code></td>
+          <td align="right"><code>C (2) · Java (1) · Notebook (1)</code></td>
         </tr>
         <tr>
           <td><strong>Account Since</strong></td>
           <td align="right"><code>Apr 2024</code></td>
         </tr>
       </table>
-      <sub>Note: Language breakdown reflects non-fork public repositories only (C: 2, Java: 1, Jupyter Notebook: 1) and excludes private or unpublished work.</sub>
+      <sub>Scope: non-fork public repositories with a detected primary language only; excludes forks, private, and unpublished work.</sub>
     </td>
   </tr>
 </table>
